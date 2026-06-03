@@ -1,0 +1,72 @@
+### Obtener todas las películas
+GET http://localhost:3000/peliculas
+
+###
+
+### Obtener película por ID
+GET http://localhost:3000/peliculas/1
+
+###
+
+### Crear película
+POST http://localhost:3000/peliculas
+Content-Type: application/json
+
+{
+    "titulo": "Titanic",
+    "genero": "Drama"
+}
+
+###
+
+### Actualizar película
+PUT http://localhost:3000/peliculas/1
+Content-Type: application/json
+
+{
+    "titulo": "Titanic Remasterizada",
+    "genero": "Drama"
+}
+
+###
+
+### Eliminar película
+DELETE http://localhost:3000/peliculas/1
+
+### Actores
+
+### Obtener todos los actores
+
+GET http://localhost:3000/actores
+
+###
+
+### Obtener actor por ID
+GET http://localhost:3000/actores/1
+
+###
+
+### Crear actor
+POST http://localhost:3000/actores
+Content-Type: application/json
+
+{
+  "nombre": "Leonardo DiCaprio",
+  "nacionalidad": "Estados Unidos"
+}
+
+###
+
+### Actualizar actor
+PUT http://localhost:3000/actores/1
+Content-Type: application/json
+
+{
+  "nombre": "Leonardo DiCaprio",
+  "nacionalidad": "EE.UU."
+}
+
+###
+
+### Eliminar actor
+DELETE http://localhost:3000/actores/1
